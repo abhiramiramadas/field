@@ -137,3 +137,9 @@ MIT — see `LICENSE`.
 Built with TypeScript, Vite, React, and a suspicious amount of interest in how systems get weird.
 
 If you want the chaos to feel more "cybernetic art museum" or more "serious scientific sandbox," I can tune the README to either direction.
+
+## What I learned
+
+**Keep the engine separate from the screen.** The simulation core (`World`, `Body`, `Force`, `Integrator`) knows nothing about React or the page, so every experiment shares it. I also learned why the double pendulum uses RK4 integration: simple step-by-step updates drift and gain fake energy, RK4 stays accurate much longer.
+
+More on [View Source](https://abhiramiramadas.github.io/view-source/projects/field.html), where I explain the tech behind my projects in plain words.
